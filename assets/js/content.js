@@ -139,7 +139,7 @@ window.SITE_CONTENT = {
       slug: "bedroom.html",
       order: 3,
       tagline: "Flat-pack 2-door and 3-door wardrobes",
-      blurb: "Hinged-door wardrobes supplied as RTA flat packs — a 2-door model and a 3-door model with drawers.",
+      blurb: "Wardrobes supplied as RTA flat packs — a 2-door model and a 3-door model with drawers.",
       models: ["MF-WD01", "MF-WD02"]
     }
   ],
