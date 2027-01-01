@@ -1,0 +1,29 @@
+LJT-001 离线与资源依赖检查记录（2027-01-01）
+
+1）HTML 引用的资源（grep 结果，全部为本地相对路径）
+href="#main"
+href="assets/css/style.css"
+href="assets/img/favicon.svg"
+src="assets/js/content.js"
+src="assets/js/main.js"
+
+2）CSS/JS/HTML 中的外部 URL、@import、url()：grep 无命中
+（assets/js/content.js 仅在注释里提到未来要填的 https://wa.me/<号码> 格式说明；当前 url 为 null，不生成任何链接）
+
+3）contact.html 页面请求（playwright-cli requests --static，本机 http://127.0.0.1:8123）
+1. [GET] http://127.0.0.1:8123/contact.html => [200] OK
+2. [GET] http://127.0.0.1:8123/assets/css/style.css => [304] Not Modified
+3. [GET] http://127.0.0.1:8123/assets/js/content.js => [304] Not Modified
+4. [GET] http://127.0.0.1:8123/assets/js/main.js => [304] Not Modified
+5. [GET] http://127.0.0.1:8123/assets/img/favicon.svg => [200] OK
+（无任何外网请求）
+
+4）控制台消息（index.html / contact.html）：Total messages: 0 (Errors: 0, Warnings: 0)
+
+5）离线 file:// 渲染（Chrome 无头 --headless=new --dump-dom，直接打开本地文件）
+index.html / products.html / entryway.html / living.html / bedroom.html / factory.html / contact.html
+7 页均渲染出 h1 与内容；详见 rendered-text-scan.txt。
+
+6）375px 横向溢出检查（playwright-cli，viewport 375x812）：
+index / products / entryway / living / bedroom / factory / contact 全部 scrollWidth=375、clientWidth=375、body.scrollWidth=375。
+详见 mobile375-overflow-check.txt。

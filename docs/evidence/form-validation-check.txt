@@ -1,0 +1,17 @@
+LJT-001 表单校验自测记录（2027-01-01）
+环境：Chrome（Playwright），http://127.0.0.1:8123/contact.html?category=living，1440x900
+工具：playwright-cli（浏览器 ljt）
+
+1）带 ?category=living 打开：Target category 自动预选 living。
+2）空提交（其余 5 字段为空）：
+   visibleErrors = ["Please complete this field." ×5]
+   resultHidden = true
+   截图：desktop-contact-validation-empty.png
+3）填写 6 字段（Test Buyer / Test Trading Co / Malaysia / living / 1 x 40HQ mixed / Port Klang）后提交：
+   visibleErrors = 0
+   resultHidden = false
+   resultHasNotSentNote = true（含 "has NOT been sent"）
+   actionText = "Open email draft"
+   actionHrefPrefix = "mailto:ericyelee@gmail.com?s"（预填主题与 6 字段的邮件草稿，不自动发送）
+   截图：desktop-contact-validation-passed.png
+4）控制台消息：Total messages: 0 (Errors: 0, Warnings: 0)

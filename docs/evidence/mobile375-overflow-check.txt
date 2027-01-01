@@ -1,0 +1,7 @@
+375px index: "375/375 body=375 page=home"
+375px products: "375/375 body=375 page=products"
+375px entryway: "375/375 body=375 page=series"
+375px living: "375/375 body=375 page=series"
+375px bedroom: "375/375 body=375 page=series"
+375px factory: "375/375 body=375 page=factory"
+375px contact: "375/375 body=375 page=contact"

@@ -1,0 +1,11 @@
+# CNAME 占位说明（此文件不是生效的 CNAME，域名未定前不要改名）
+#
+# GitHub Pages 自定义域名流程（域名由主人确认并付款注册后才做）：
+# 1. 把本文件复制为仓库根目录的 CNAME（去掉注释行，只保留域名一行），例如：
+#    www.bluejetfurniture.com
+#    或裸域 bluejetfurniture.com
+# 2. 在仓库 Settings → Pages → Custom domain 填入同一域名并保存。
+# 3. 按交付说明里的 DNS 配置值到域名注册商添加解析，等待生效后勾选 Enforce HTTPS。
+#
+# 未定前保持本文件为 CNAME.sample，站点不写死任何域名。
+www.example.com

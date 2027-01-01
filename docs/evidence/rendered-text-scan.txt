@@ -1,0 +1,48 @@
+[index] file:// rendered chars=4233 | h1=Melamine Board Flat-Pack Cabinets — Own Factory, Huzhou, China
+[products] file:// rendered chars=2590 | h1=Products
+[entryway] file:// rendered chars=1765 | h1=Entryway
+[living] file:// rendered chars=1839 | h1=Living
+[bedroom] file:// rendered chars=1781 | h1=Bedroom
+[factory] file:// rendered chars=2874 | h1=Factory &amp; Materials
+[contact] file:// rendered chars=1449 | h1=Request a quotation
+
+== rendered-text scan (7 pages, Chrome headless file:// dump-dom) ==
+price-like currency+digit: 0 hit(s)
+forbidden cert terms: 0 hit(s)
+market marks: 0 hit(s)
+whatsapp links/numbers: 0 hit(s)
+capacity/scale claims: 0 hit(s)
+external urls in rendered text: 0 hit(s)
+
+== required content present ==
+OK  ericyelee@gmail.com
+OK  MF-SH01
+OK  MF-EC01
+OK  MF-TV01
+OK  MF-TV02
+OK  MF-WD01
+OK  MF-WD02
+OK  800 / 1000 / 1200 × 350 × 1000 mm
+OK  1000 × 350 × 800 mm
+OK  1200 / 1500 / 1800 / 2000 mm
+OK  1500 / 1800 mm
+OK  800 × 600 × 1800 mm
+OK  1200 / 1500 × 600 × 2000 mm
+OK  15 / 18 mm MFC
+OK  18 mm MFC
+OK  flame-retardant lining
+OK  Hanging rail load ≥ 25 kg
+OK  HMR
+OK  30% T/T deposit
+OK  70% against copy of B/L
+OK  EXW / FOB / CIF
+OK  20 days
+OK  Huzhou, China
+OK  40HQ mixed loading
+OK  Retailers
+OK  Distributors
+OK  Project Buyers
+OK  FOB / EXW quotation on request
+OK  WhatsApp · coming soon
+phone-like sequences: 0
+WhatsApp anchor links in rendered DOM: 0
