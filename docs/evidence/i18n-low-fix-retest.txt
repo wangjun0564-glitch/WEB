@@ -1,0 +1,11 @@
+LJT-001 v0.3 6 语独立测试低优先级问题修复与自测（2027-01-01 20:30，M02）
+独立测试报告：C:/Users/42198/AppData/Local/Temp/ljt-indep-v03-report.md（总体结论「可交付」，1~12 项全通过，F-01~F-05 五项低优先级问题）
+
+修复项与复测结果：
+- F-01 品牌副标题仅中文本地化：assets/js/i18n.js 补 es/fr/ar/ru 映射。复测 6 语 .brand-text small：en=International Trade Co., Ltd.、zh=国际贸易有限公司、es=Comercio Internacional、fr=Commerce International、ar=التجارة الدولية、ru=Международная торговля。
+- F-02 分享型 ?lang= 链接站内导航回落英文：assets/js/main.js 新增 initLangLinkContinuity()（仅对非默认语言的站内 .html 链接追加当前 ?lang=，保留原有查询与 #锚点，不改 localStorage）。复测：清空 localStorage → index.html?lang=ar → 展开 375px 菜单 → 点 Products → {"lang":"ar","dir":"rtl","url":"http://127.0.0.1:8123/products.html?lang=ar","storage":null,"sw":375}。
+- F-05 375px 品牌名 BlueJet 折行：assets/css/style.css 给 .brand-text strong 加 white-space: nowrap，≤400px 字号 0.95rem。复测 6 语 .brand-text strong 高度 18px（原 40px 两行），sw 恒 375。
+- F-04 文档文案差异：交付说明.md 页头 WhatsApp 胶囊描述与页面一致（胶囊文字 WhatsApp，title/联系页 Coming soon）；docs/测试报告.md「空提交 5 条提示」更正为 6 条。
+- F-03 文档路径/提交标识陈旧：随最终交付文档更新为实际线上地址与最终提交标识（合并推送后定稿）。
+
+回归自测：重跑 7 页 × 6 语 = 42 组合（docs/evidence/i18n-self-test.json 同脚本）：42 行全部 sw=375/cw=375、residual=[]、waLinks=0、priceDigits=false；external=[]、consoleErrors=[]；afterReload ar/rtl；queryOverride fr/bedroom 正常。

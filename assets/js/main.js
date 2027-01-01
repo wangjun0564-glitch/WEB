@@ -745,10 +745,30 @@
     else if (page === "contact") { renderContact(main); initContactForm(); }
   }
 
+  // 分享型 ?lang= 链接不写 localStorage；点击站内 .html 链接时带上当前语言，避免导航回落到英文。
+  function initLangLinkContinuity() {
+    document.addEventListener("click", function (event) {
+      if (currentLang === L.defaultLang) return;
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      var node = event.target;
+      if (!node || !node.closest) return;
+      var link = node.closest("a[href]");
+      if (!link) return;
+      var href = link.getAttribute("href");
+      if (!href || !/\.html(?:[?#]|$)/i.test(href) || /^https?:/i.test(href) || /[?&]lang=/.test(href)) return;
+      var parts = href.split("#");
+      var base = parts[0];
+      var hash = parts.length > 1 ? "#" + parts.slice(1).join("#") : "";
+      event.preventDefault();
+      window.location.href = base + (base.indexOf("?") === -1 ? "?" : "&") + "lang=" + encodeURIComponent(currentLang) + hash;
+    });
+  }
+
   function boot() {
     currentLang = urlLang() || storedLang() || (L.defaultLang || "en");
     if (!isEnabled(currentLang)) currentLang = L.defaultLang || "en";
     renderPage();
+    initLangLinkContinuity();
   }
 
   if (document.readyState === "loading") {

@@ -137,7 +137,7 @@ a:hover { color: var(--green-deep); }
   line-height: 1.2;
   min-width: 0;
 }
-.brand-text strong { font-size: 1.05rem; letter-spacing: 0.01em; }
+.brand-text strong { font-size: 1.05rem; letter-spacing: 0.01em; white-space: nowrap; }
 .brand-text small { font-size: 0.68rem; color: var(--muted); letter-spacing: 0.02em; }
 
 .nav-toggle {
@@ -961,6 +961,7 @@ table {
 }
 
 @media (max-width: 400px) {
+  .brand-text strong { font-size: 0.95rem; }
   .brand-text small { display: none; }
   .lang-label { display: none; }
   #lang-select { max-width: 80px; padding: 5px 4px; }
